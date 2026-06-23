@@ -152,7 +152,7 @@ function handleEditClick(e) {
   saveTasksToLocalStorage();
 }
 
-//Voice handled adding task logic   [start]
+//Voice handled adding task logic [Start]
 document.addEventListener("DOMContentLoaded", function () {
   const recognition = new (window.SpeechRecognition ||
     window.webkitSpeechRecognition)();
